@@ -301,7 +301,7 @@ input:focus-visible {
     font-size: 1.5rem;
     color: var(--global-theme-color);
   }
-  .research-index,
+  .research-index nav,
   .topic-reading {
     display: flex;
     flex-wrap: wrap;
@@ -317,9 +317,16 @@ input:focus-visible {
   .research-index {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    justify-items: start;
+    gap: 24px;
     max-width: 44rem;
-    margin-top: 24px;
+    nav {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    h2 {
+      margin: 0 0 4px;
+      font-size: 1.125rem;
+    }
   }
   .research-topic {
     border-top: 1px solid var(--global-divider-color);

@@ -23,33 +23,36 @@
   reading:
     - key: sprague2027hessian
       label: Hessian-informed flow matching
+      application: Molecular structure generation
     - key: zhou2026robustdock
       label: Flexible molecular docking
+      application: Protein–ligand docking
 - id: control
   title: Time series and control
   icon: wave-sine
   overview: >-
-    My work on dynamical systems spans adaptive control and reinforcement learning, with applications
-    in robotics and earthquake engineering.
+    I’ve worked on adaptive control and reinforcement learning in robotics and earthquake engineering.
+    For a quadcopter, a drop in measured altitude could signal a real descent or a sensor fault.
   interest: >-
-    I’m interested in system identification from input–output data and in using the resulting models
-    for forecasting and feedback control. I also want to understand when foundation models for time series
-    can generalize to new systems and operating conditions.
+    I’m interested in learning a system’s dynamics from control inputs and noisy measurements. I want to
+    understand when state-space models and time series foundation models can forecast reliably despite
+    sensor drift or missing readings, and how forecast errors affect feedback control.
   reading:
     - key: kurucu2026intelligent
       label: Reinforcement learning for seismic control
+      application: Earthquake engineering
     - key: kurucu2024normalized
       label: Quadcopter position control
+      application: Robotics and flight control
 - id: learning-theory
   title: Learning theory and optimization
   icon: math-function
   overview: >-
-    My work on robust learning includes using fractional derivatives to design adaptive loss functions
-    that limit the influence of outliers and mislabeled examples during training.
+    A model can make a large error on a mislabeled example or on a rare but valid one. My work on robust
+    learning explores how much influence each example should have during training.
   interest: >-
-    I’m interested in how optimization shapes generalization and robustness. In particular, I want to understand
-    why models that fit the training data equally well can differ in their sensitivity to noise and shifts
-    in the data distribution.
+    I’m interested in how optimization shapes which patterns a model learns and which examples it memorizes.
+    I want to understand when a model can generalize from rare examples without memorizing label noise.
   reading:
     - key: kurucu2025fractional
       label: Adaptive robust loss functions
