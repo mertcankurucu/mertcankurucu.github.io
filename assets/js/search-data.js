@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "My research spans robust generative modeling, physical systems, learning theory, time series, and control.",
+          description: "I study how to learn from imperfect data, with applications in generative modeling, time series forecasting, and control of physical systems.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -59,22 +59,22 @@ ninja.data = [{
     },
   
     {
-      id: "research-learning-theory",
-      title: "Learning theory and optimization",
-      description: "Adaptive robust loss functions · Classification with noisy labels",
-      section: "Research",
-      handler: () => {
-        window.location.href = "/research/#learning-theory";
-      },
-    },
-  
-    {
       id: "research-control",
       title: "Time series and control",
       description: "Reinforcement learning for seismic control · Quadcopter position control",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#control";
+      },
+    },
+  
+    {
+      id: "research-learning-theory",
+      title: "Learning theory and optimization",
+      description: "Adaptive robust loss functions · Classification with noisy labels",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#learning-theory";
       },
     },
   {id: "news-our-paper-when-fractional-calculus-meets-robust-learning-adaptive-robust-loss-functions-was-published-in-knowledge-based-systems",
