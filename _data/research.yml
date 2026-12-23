@@ -1,60 +1,89 @@
-- id: robust-generative-models
-  title: Robust generative models
-  icon: chart-dots
-  overview: >-
-    In flow matching, a corrupted sample changes the path from noise to data, while an incorrect label
-    associates that path with the wrong class. We developed a weighting rule for each type of error.
-  interest: >-
-    I want to extend robust flow matching beyond class labels to text prompts and continuous variables.
-    I’m particularly interested in text-to-image generation with noisy captions, generating molecules with
-    specified properties, and modeling dynamical systems from uncertain initial conditions.
-  reading:
-    - key: kurucu2026robustflow
-      label: Robust flow matching
-- id: physical-systems
-  title: Generative AI for physical systems
-  icon: atom
-  overview: >-
-    I work on generating 3D molecular structures and predicting how molecules bind to proteins. In Hessian-Informed
-    Flow Matching, we used the curvature of a molecule’s energy landscape to shape the paths from noise to data.
-  interest: >-
-    I want to extend flow matching to other physical systems by incorporating symmetries into the learned
-    velocity field and using conservation laws to constrain the trajectories the model generates.
-  reading:
-    - key: sprague2027hessian
-      label: Hessian-informed flow matching
-      application: Molecular structure generation
-    - key: zhou2026robustdock
-      label: Flexible molecular docking
-      application: Protein–ligand docking
-- id: control
-  title: Time series and control
-  icon: wave-sine
-  overview: >-
-    I’ve worked on adaptive control and reinforcement learning in robotics and earthquake engineering.
-    For a quadcopter, a drop in measured altitude could signal a real descent or a sensor fault.
-  interest: >-
-    I’m interested in learning a system’s dynamics from control inputs and noisy measurements. I want to
-    understand when state-space models and time series foundation models can forecast reliably despite
-    sensor drift or missing readings, and how forecast errors affect feedback control.
-  reading:
-    - key: kurucu2026intelligent
-      label: Reinforcement learning for seismic control
-      application: Earthquake engineering
-    - key: kurucu2024normalized
-      label: Quadcopter position control
-      application: Robotics and flight control
-- id: learning-theory
-  title: Learning theory and optimization
-  icon: math-function
-  overview: >-
-    A model can make a large error on a mislabeled example or on a rare but valid one. My work on robust
-    learning explores how much influence each example should have during training.
-  interest: >-
-    I’m interested in how optimization shapes which patterns a model learns and which examples it memorizes.
-    I want to understand when a model can generalize from rare examples without memorizing label noise.
-  reading:
-    - key: kurucu2025fractional
-      label: Adaptive robust loss functions
-    - key: kurucu2025classification
-      label: Classification with noisy labels
+tracks:
+  - id: learning-theory
+    title: Deep learning under uncertainty and imperfect supervision
+    icon: chart-dots
+    overview: >-
+      A model can make a large error on a mislabeled example or on a rare but valid one.
+      My work on robust learning explores how much influence each example should have during training.
+    interest: >-
+      I’m interested in the theory of generalization when labels are scarce or unreliable.
+      I want to understand how the choice of optimization algorithm affects a model’s ability to
+      learn from rare examples without memorizing label noise.
+    reading:
+      - kurucu2025classification
+      - kurucu2025fractional
+  - id: robust-generative-models
+    title: Robust and physics-informed generative modeling
+    heading_id: physical-systems # Preserve links to the former physical systems section.
+    icon: atom
+    overview: >-
+      In robust flow matching, we developed separate weighting rules for corrupted samples and incorrect labels.
+      In Hessian-Informed Flow Matching, we used the curvature of a molecule’s energy landscape to guide
+      the generation of 3D structures.
+    interest: >-
+      I want to extend robust flow matching to text prompts and continuous variables.
+      Examples include text-to-image generation with noisy captions and generating molecules with
+      specified properties. I’m also interested in how symmetries and conservation laws can
+      constrain the trajectories a model generates.
+    reading:
+      - kurucu2026robustflow
+      - sprague2027hessian
+  - id: time-series
+    title: Time series and dynamical systems
+    icon: wave-sine
+    overview: >-
+      I’ve studied how to tune a quadcopter’s position controller using acceleration measurements.
+      One challenge in working with sensor data is distinguishing a real change in the system from a sensor fault.
+    interest: >-
+      I’m interested in learning a system’s dynamics from control inputs and noisy measurements.
+      I want to understand how sensor drift, missing readings, and changes in operating conditions
+      affect forecasts from state-space models and time series foundation models.
+    reading:
+      - kurucu2024normalized
+  - id: control
+    title: Reinforcement learning and adaptive control
+    icon: adjustments-horizontal
+    overview: >-
+      I’ve developed methods for tuning feedback controllers online. I’ve also used deep
+      reinforcement learning to adjust friction dampers as a building responds to an earthquake.
+    interest: >-
+      I’m interested in learning control policies that adapt to changes in a system’s dynamics.
+      For example, I want to study how a robot can compensate for an unfamiliar payload or an
+      external disturbance while maintaining stable feedback control.
+    reading:
+      - kurucu2024normalized
+      - kurucu2026intelligent
+
+applications:
+  - id: robotics
+    title: Robotics and dynamical systems
+    overview: >-
+      I’m interested in using sensor data to model how a robot responds to control inputs and to improve
+      how it tracks a desired trajectory.
+    reading:
+      - kurucu2024normalized
+  - id: life-sciences
+    title: Life sciences
+    overview: >-
+      I work on generating 3D molecular structures and predicting how a molecule binds to a protein.
+    reading:
+      - sprague2027hessian
+      - zhou2026robustdock
+  - id: structural-dynamics
+    title: Structural dynamics and vibration control
+    overview: >-
+      I’ve studied where to place friction dampers in buildings and how to adjust them in real time
+      to reduce vibrations.
+    reading:
+      - kurucu2024intelligent
+      - kurucu2026intelligent
+
+papers:
+  kurucu2025classification: Classification with noisy labels
+  kurucu2025fractional: Adaptive robust loss functions
+  kurucu2026robustflow: Robust flow matching
+  sprague2027hessian: Hessian-informed flow matching
+  kurucu2024normalized: Quadcopter position control
+  kurucu2026intelligent: Reinforcement learning for seismic control
+  zhou2026robustdock: Protein–ligand docking
+  kurucu2024intelligent: Optimal damper placement

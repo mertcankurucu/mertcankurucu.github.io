@@ -52,11 +52,17 @@ ninja.data = [
       {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
-  {% for topic in site.data.research %}
+  {% assign research_topics = site.data.research.tracks | concat: site.data.research.applications %}
+  {% for topic in research_topics %}
+    {% capture related_papers -%}
+      {%- for key in topic.reading -%}
+        {{- site.data.research.papers[key] -}}{% unless forloop.last %} · {% endunless %}
+      {%- endfor -%}
+    {%- endcapture %}
     {
       id: "research-{{ topic.id }}",
       title: {{ topic.title | jsonify }},
-      description: {{ topic.reading | map: 'label' | join: ' · ' | jsonify }},
+      description: {{ related_papers | jsonify }},
       section: "Research",
       handler: () => {
         window.location.href = "{{ '/research/' | relative_url }}#{{ topic.id }}";

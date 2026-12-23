@@ -29,15 +29,15 @@ layout: default
 
       <section class="home-section" aria-labelledby="directions-heading">
         <div class="section-heading">
-          <h2 id="directions-heading">Research directions</h2>
+          <h2 id="directions-heading">Research tracks</h2>
           <a href="{{ '/research/' | relative_url }}">Explore research</a>
         </div>
         <ul class="research-directions">
-          {% for topic in site.data.research %}
+          {% for topic in site.data.research.tracks %}
             <li>
               <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">
                 <i class="ti ti-{{ topic.icon }}" aria-hidden="true"></i>
-                {{ topic.title }}
+                <span>{{ topic.title }}</span>
               </a>
             </li>
           {% endfor %}
