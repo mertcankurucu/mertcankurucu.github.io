@@ -5,7 +5,7 @@ title: Research
 academic: true
 nav: true
 nav_order: 1
-description: I study robust generative models and their use in physical systems, drawing on learning theory, optimization, and control.
+description: My research spans robust generative modeling, physical systems, learning theory, time series, and control.
 ---
 
 <nav class="research-index" aria-label="Research directions">
@@ -17,6 +17,7 @@ description: I study robust generative models and their use in physical systems,
 <section class="research-topic" id="{{ topic.id }}" aria-labelledby="{{ topic.id }}-heading">
   <h2 id="{{ topic.id }}-heading"><i class="ti ti-{{ topic.icon }}" aria-hidden="true"></i>{{ topic.title }}</h2>
   <p>{{ topic.overview }}</p>
+  <p><strong>{{ topic.interest }}</strong></p>
   <ul class="topic-reading" aria-label="Related papers">
     {% for paper in topic.reading %}
       <li><a href="{{ '/publications/' | relative_url }}#{{ paper.key }}">{{ paper.label }}</a></li>

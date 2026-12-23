@@ -2,9 +2,12 @@
   title: Robust generative models
   icon: chart-dots
   overview: >-
-    In flow matching, a corrupted sample changes the path a model learns from noise to data, while an incorrect label
-    associates that path with the wrong class. We developed a weighting rule for each type of error. I’m interested in
-    extending these methods to datasets where some classes are much less common than others.
+    In flow matching, a corrupted sample changes the path from noise to data, while an incorrect label
+    associates that path with the wrong class. We developed a weighting rule for each type of error.
+  interest: >-
+    I want to extend robust flow matching beyond class labels to text prompts and continuous variables.
+    I’m particularly interested in text-to-image generation with noisy captions, generating molecules with
+    specified properties, and modeling dynamical systems from uncertain initial conditions.
   reading:
     - key: kurucu2026robustflow
       label: Robust flow matching
@@ -14,7 +17,9 @@
   overview: >-
     I work on generating 3D molecular structures and predicting how molecules bind to proteins. In Hessian-Informed
     Flow Matching, we used the curvature of a molecule’s energy landscape to shape the paths from noise to data.
-    I’m interested in extending this approach to other physical systems where training data are scarce.
+  interest: >-
+    I want to extend flow matching to other physical systems by incorporating symmetries into the learned
+    velocity field and using conservation laws to constrain the trajectories the model generates.
   reading:
     - key: sprague2027hessian
       label: Hessian-informed flow matching
@@ -24,21 +29,25 @@
   title: Learning theory and optimization
   icon: math-function
   overview: >-
-    I use fractional derivatives to design loss functions that adapt to outliers and label noise during training.
-    A central theme in this work is the trade-off between robustness and convergence speed. I’m interested in
-    developing a theoretical account of this trade-off for generative models.
+    I use fractional derivatives to design adaptive loss functions. These losses adjust how strongly outliers
+    and mislabeled examples influence training.
+  interest: >-
+    I’m interested in the conditions under which adaptive losses can make learning more robust to noise
+    without slowing convergence.
   reading:
     - key: kurucu2025fractional
       label: Adaptive robust loss functions
     - key: kurucu2025classification
       label: Classification with noisy labels
 - id: control
-  title: Control and reinforcement learning
+  title: Time series and control
   icon: wave-sine
   overview: >-
     I’ve worked on adaptive control for quadcopters and used deep reinforcement learning to adjust friction dampers
-    in buildings during earthquakes. A next step is to study whether applying fractional derivatives to
-    temporal-difference errors can make reinforcement learning more robust to adversarial disturbances.
+    in buildings during earthquakes.
+  interest: >-
+    I’m interested in foundation models for time series, particularly how well they transfer across
+    dynamical systems and how reliably they forecast behavior under changing operating conditions.
   reading:
     - key: kurucu2026intelligent
       label: Reinforcement learning for seismic control
