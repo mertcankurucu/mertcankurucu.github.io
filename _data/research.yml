@@ -1,0 +1,38 @@
+- id: robust-generative-models
+  title: Robust generative models
+  icon: chart-dots
+  question: How can a model tell a rare example from a corrupted one?
+  overview: In flow matching, a model learns to transform noise into data. A corrupted target can pull the model toward the wrong sample, while an incorrect label can teach it the wrong association. I study how each type of error affects training and how to limit its influence.
+  reading:
+    - key: kurucu2026robustflow
+      label: Robust flow matching
+    - key: kurucu2025classification
+      label: Classification with noisy labels
+- id: physical-systems
+  title: Generative AI for physical systems
+  icon: atom
+  question: How can molecular energy guide the generation of 3D structures?
+  overview: A small change in a bond length can cost more energy than a much larger change in a flexible part of a molecule. I use the curvature of the energy landscape to design paths that account for these differences when training generative models.
+  reading:
+    - key: sprague2027hessian
+      label: Hessian-informed flow matching
+    - key: zhou2026robustdock
+      label: Flexible molecular docking
+- id: learning-theory
+  title: Learning theory and optimization
+  icon: math-function
+  question: When should a learning algorithm trust a large error?
+  overview: A large error might signal a bad label or an example the model has yet to understand. I study how the shape of a loss function changes which examples drive an update. Fractional calculus gives us a way to adjust that shape during training.
+  reading:
+    - key: kurucu2025fractional
+      label: Adaptive robust loss functions
+- id: control
+  title: Control and reinforcement learning
+  icon: wave-sine
+  question: How can a controller adapt to disturbances it has never seen?
+  overview: I work on feedback control and reinforcement learning for dynamical systems. Two examples are controlling a quadcopter’s position and adjusting friction dampers to reduce a building’s motion during an earthquake.
+  reading:
+    - key: kurucu2026intelligent
+      label: Reinforcement learning for seismic control
+    - key: kurucu2024normalized
+      label: Quadcopter position control

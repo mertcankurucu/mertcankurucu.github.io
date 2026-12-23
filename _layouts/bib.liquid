@@ -52,7 +52,13 @@
           {{ author.first }}
           {{ author.last }}
         {%- endif -%}
+        {%- if presentation.equal_contributors and forloop.index <= presentation.equal_contributors -%}
+          <sup>*</sup>
+        {%- endif -%}
       {% endfor %}
+      {% if presentation.equal_contributors %}
+        <span class="publication-credit">* Equal contribution</span>
+      {% endif %}
     </p>
     <p class="publication-venue">
       {% if entry.journal %}{{ entry.journal }}{% elsif entry.booktitle %}{{ entry.booktitle }}{% elsif entry.eprint %}Preprint{% endif %}

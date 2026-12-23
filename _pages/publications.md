@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: Publications
 academic: true
-description: Generative modeling, robust learning, optimization, and control.
+description: Papers on generative models, robust learning, optimization, and control.
 nav: true
 nav_order: 2
 ---

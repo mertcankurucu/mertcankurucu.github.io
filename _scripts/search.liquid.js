@@ -52,6 +52,17 @@ ninja.data = [
       {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
+  {% for topic in site.data.research %}
+    {
+      id: "research-{{ topic.id }}",
+      title: {{ topic.title | jsonify }},
+      description: {{ topic.question | jsonify }},
+      section: "Research",
+      handler: () => {
+        window.location.href = "{{ '/research/' | relative_url }}#{{ topic.id }}";
+      },
+    },
+  {% endfor %}
   {%- if site.posts_in_search -%}
     {%- for post in site.posts -%}
       {
@@ -91,11 +102,13 @@ ninja.data = [
           title: '{{ title | escape | emojify | truncatewords: 13 }}',
           description: "{{ item.description | strip_html | strip_newlines | escape | strip }}",
           section: "{{ collection.label | capitalize }}",
-          {%- unless item.inline -%}
-            handler: () => {
+          handler: () => {
+            {%- if item.inline and collection.label == 'news' -%}
+              window.location.href = "{{ '/news/' | relative_url }}#{{ item.slug }}";
+            {%- else -%}
               window.location.href = "{{ item.url | relative_url }}";
-            },
-          {%- endunless -%}
+            {%- endif -%}
+          },
         },
       {%- endfor -%}
     {%- endif -%}

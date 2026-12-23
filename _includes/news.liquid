@@ -22,6 +22,7 @@
 <ul class="news-list">
   {% for item in news_items limit: news_limit %}
     <li
+      id="{{ item.slug }}"
       {% if item.undated %}
         class="news-undated"
       {% endif %}
