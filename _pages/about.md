@@ -17,4 +17,6 @@ announcements:
 selected_papers: true
 ---
 
-At [KTH’s Robotics, Perception and Learning division](https://www.kth.se/is/rpl), I work with [Hossein Azizpour](https://scholar.google.com.tr/citations?user=t6CRgJsAAAAJ) on flow matching. I’m also a research and teaching assistant at [Istanbul Technical University](https://www.itu.edu.tr/en), where I earned my Ph.D. in Control and Automation Engineering in 2025.
+I am a Visiting Postdoctoral Researcher at KTH Royal Institute of Technology, working with [Hossein Azizpour](https://scholar.google.com.tr/citations?user=t6CRgJsAAAAJ) in the [Robotics, Perception and Learning (RPL) division](https://www.kth.se/is/rpl).
+
+I am also a Research and Teaching Assistant in the Department of Control and Automation Engineering at [Istanbul Technical University](https://www.itu.edu.tr/en), where I received my Ph.D. in 2025.
