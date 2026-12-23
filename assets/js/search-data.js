@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "I study how to learn from imperfect data, with applications in generative modeling, time series forecasting, and control of physical systems.",
+          description: "I study how models learn from imperfect data and how knowledge of physical systems can guide generation, forecasting, and control.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -38,43 +38,81 @@ ninja.data = [{
             window.location.href = "/cv/";
           },
         },
+  
+    
+    {
+      id: "research-learning-theory",
+      title: "Deep learning under uncertainty and imperfect supervision",
+      description: "Classification with noisy labels · Adaptive robust loss functions",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#learning-theory";
+      },
+    },
+  
+    
     {
       id: "research-robust-generative-models",
-      title: "Robust generative models",
-      description: "Robust flow matching",
+      title: "Robust and physics-informed generative modeling",
+      description: "Robust flow matching · Hessian-informed flow matching",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#robust-generative-models";
       },
     },
   
+    
     {
-      id: "research-physical-systems",
-      title: "Generative AI for physical systems",
-      description: "Hessian-informed flow matching · Flexible molecular docking",
+      id: "research-time-series",
+      title: "Time series and dynamical systems",
+      description: "Quadcopter position control",
       section: "Research",
       handler: () => {
-        window.location.href = "/research/#physical-systems";
+        window.location.href = "/research/#time-series";
       },
     },
   
+    
     {
       id: "research-control",
-      title: "Time series and control",
-      description: "Reinforcement learning for seismic control · Quadcopter position control",
+      title: "Reinforcement learning and adaptive control",
+      description: "Quadcopter position control · Reinforcement learning for seismic control",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#control";
       },
     },
   
+    
     {
-      id: "research-learning-theory",
-      title: "Learning theory and optimization",
-      description: "Adaptive robust loss functions · Classification with noisy labels",
+      id: "research-robotics",
+      title: "Robotics and dynamical systems",
+      description: "Quadcopter position control",
       section: "Research",
       handler: () => {
-        window.location.href = "/research/#learning-theory";
+        window.location.href = "/research/#robotics";
+      },
+    },
+  
+    
+    {
+      id: "research-life-sciences",
+      title: "Life sciences",
+      description: "Hessian-informed flow matching · Protein–ligand docking",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#life-sciences";
+      },
+    },
+  
+    
+    {
+      id: "research-structural-dynamics",
+      title: "Structural dynamics and vibration control",
+      description: "Optimal damper placement · Reinforcement learning for seismic control",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#structural-dynamics";
       },
     },
   {id: "news-our-paper-when-fractional-calculus-meets-robust-learning-adaptive-robust-loss-functions-was-published-in-knowledge-based-systems",
