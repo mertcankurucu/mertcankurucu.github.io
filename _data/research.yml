@@ -25,31 +25,33 @@
       label: Hessian-informed flow matching
     - key: zhou2026robustdock
       label: Flexible molecular docking
-- id: learning-theory
-  title: Learning theory and optimization
-  icon: math-function
-  overview: >-
-    I use fractional derivatives to design adaptive loss functions. These losses adjust how strongly outliers
-    and mislabeled examples influence training.
-  interest: >-
-    I’m interested in the conditions under which adaptive losses can make learning more robust to noise
-    without slowing convergence.
-  reading:
-    - key: kurucu2025fractional
-      label: Adaptive robust loss functions
-    - key: kurucu2025classification
-      label: Classification with noisy labels
 - id: control
   title: Time series and control
   icon: wave-sine
   overview: >-
-    I’ve worked on adaptive control for quadcopters and used deep reinforcement learning to adjust friction dampers
-    in buildings during earthquakes.
+    My work on dynamical systems spans adaptive control and reinforcement learning, with applications
+    in robotics and earthquake engineering.
   interest: >-
-    I’m interested in foundation models for time series, particularly how well they transfer across
-    dynamical systems and how reliably they forecast behavior under changing operating conditions.
+    I’m interested in system identification from input–output data and in using the resulting models
+    for forecasting and feedback control. I also want to understand when foundation models for time series
+    can generalize to new systems and operating conditions.
   reading:
     - key: kurucu2026intelligent
       label: Reinforcement learning for seismic control
     - key: kurucu2024normalized
       label: Quadcopter position control
+- id: learning-theory
+  title: Learning theory and optimization
+  icon: math-function
+  overview: >-
+    My work on robust learning includes using fractional derivatives to design adaptive loss functions
+    that limit the influence of outliers and mislabeled examples during training.
+  interest: >-
+    I’m interested in how optimization shapes generalization and robustness. In particular, I want to understand
+    why models that fit the training data equally well can differ in their sensitivity to noise and shifts
+    in the data distribution.
+  reading:
+    - key: kurucu2025fractional
+      label: Adaptive robust loss functions
+    - key: kurucu2025classification
+      label: Classification with noisy labels

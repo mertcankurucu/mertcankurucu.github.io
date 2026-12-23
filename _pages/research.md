@@ -5,7 +5,7 @@ title: Research
 academic: true
 nav: true
 nav_order: 1
-description: My research spans robust generative modeling, physical systems, learning theory, time series, and control.
+description: I study how to learn from imperfect data, with applications in generative modeling, time series forecasting, and control of physical systems.
 ---
 
 <nav class="research-index" aria-label="Research directions">
