@@ -56,7 +56,7 @@ ninja.data = [
     {
       id: "research-{{ topic.id }}",
       title: {{ topic.title | jsonify }},
-      description: {{ topic.question | jsonify }},
+      description: {{ topic.reading | map: 'label' | join: ' · ' | jsonify }},
       section: "Research",
       handler: () => {
         window.location.href = "{{ '/research/' | relative_url }}#{{ topic.id }}";

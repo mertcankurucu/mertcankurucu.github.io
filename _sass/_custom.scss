@@ -275,24 +275,19 @@ input:focus-visible {
     scroll-margin-top: 90px;
   }
   .research-directions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 10px 16px;
     list-style: none;
     margin: 0;
     padding: 0;
-    li {
-      display: grid;
-      grid-template-columns: 1.6rem 1fr;
-      gap: 14px;
-      align-items: start;
-    }
-    li + li {
-      margin-top: 18px;
-    }
-    h3 {
-      margin: 0 0 3px;
-    }
-    p {
-      margin: 0;
-      font-size: 1rem;
+    a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-block: 3px;
+      font-weight: 600;
+      line-height: 1.4;
     }
   }
   .research-directions i,
@@ -683,9 +678,6 @@ input:focus-visible {
     }
     .research-index {
       grid-template-columns: 1fr;
-    }
-    .research-directions li {
-      gap: 10px;
     }
     .section-heading {
       align-items: start;

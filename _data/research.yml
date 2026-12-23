@@ -1,18 +1,20 @@
 - id: robust-generative-models
   title: Robust generative models
   icon: chart-dots
-  question: How can a model tell a rare example from a corrupted one?
-  overview: In flow matching, a model learns to transform noise into data. A corrupted target can pull the model toward the wrong sample, while an incorrect label can teach it the wrong association. I study how each type of error affects training and how to limit its influence.
+  overview: >-
+    In flow matching, a corrupted sample changes the path a model learns from noise to data, while an incorrect label
+    associates that path with the wrong class. We developed a weighting rule for each type of error. I’m interested in
+    extending these methods to datasets where some classes are much less common than others.
   reading:
     - key: kurucu2026robustflow
       label: Robust flow matching
-    - key: kurucu2025classification
-      label: Classification with noisy labels
 - id: physical-systems
   title: Generative AI for physical systems
   icon: atom
-  question: How can molecular energy guide the generation of 3D structures?
-  overview: A small change in a bond length can cost more energy than a much larger change in a flexible part of a molecule. I use the curvature of the energy landscape to design paths that account for these differences when training generative models.
+  overview: >-
+    My work on molecular generation and docking brings physical structure into generative modeling. In Hessian-Informed
+    Flow Matching, we used the curvature of a molecule’s energy landscape to guide the generation of 3D structures.
+    My broader goal is to use physical knowledge to train generative models with less data.
   reading:
     - key: sprague2027hessian
       label: Hessian-informed flow matching
@@ -21,16 +23,22 @@
 - id: learning-theory
   title: Learning theory and optimization
   icon: math-function
-  question: When should a learning algorithm trust a large error?
-  overview: A large error might signal a bad label or an example the model has yet to understand. I study how the shape of a loss function changes which examples drive an update. Fractional calculus gives us a way to adjust that shape during training.
+  overview: >-
+    I use fractional derivatives to design loss functions that adapt to outliers and label noise during training.
+    A central theme in this work is the trade-off between robustness and convergence speed. I’m interested in
+    developing a theoretical account of this trade-off for generative models.
   reading:
     - key: kurucu2025fractional
       label: Adaptive robust loss functions
+    - key: kurucu2025classification
+      label: Classification with noisy labels
 - id: control
   title: Control and reinforcement learning
   icon: wave-sine
-  question: How can a controller adapt to disturbances it has never seen?
-  overview: I work on feedback control and reinforcement learning for dynamical systems. Two examples are controlling a quadcopter’s position and adjusting friction dampers to reduce a building’s motion during an earthquake.
+  overview: >-
+    I’ve worked on adaptive control for quadcopters and used deep reinforcement learning to adjust friction dampers
+    in buildings during earthquakes. One direction for future work is to apply fractional derivatives to the prediction
+    errors that guide reinforcement learning, with the goal of making training more robust to adversarial disturbances.
   reading:
     - key: kurucu2026intelligent
       label: Reinforcement learning for seismic control
