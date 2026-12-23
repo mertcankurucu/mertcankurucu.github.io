@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "I study robust generative models and their use in physical systems, drawing on learning theory, optimization, and control.",
+          description: "My research spans robust generative modeling, physical systems, learning theory, time series, and control.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -70,7 +70,7 @@ ninja.data = [{
   
     {
       id: "research-control",
-      title: "Control and reinforcement learning",
+      title: "Time series and control",
       description: "Reinforcement learning for seismic control · Quadcopter position control",
       section: "Research",
       handler: () => {
