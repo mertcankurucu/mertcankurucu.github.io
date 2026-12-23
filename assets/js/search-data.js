@@ -9,9 +9,16 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
+  },{id: "nav-research",
+          title: "Research",
+          description: "I study how models learn from noisy data and how the physics of a system can guide generation and control.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
           title: "Publications",
-          description: "Generative modeling, robust learning, optimization, and control.",
+          description: "Papers on generative models, robust learning, optimization, and control.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
@@ -30,16 +37,67 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "news-our-paper-when-fractional-calculus-meets-robust-learning-adaptive-robust-loss-functions-was-published-in-knowledge-based-systems",
-          title: 'Our paper “When fractional calculus meets robust learning: Adaptive robust loss functions” was...',
+        },
+    {
+      id: "research-robust-generative-models",
+      title: "Robust generative models",
+      description: "How can a model tell a rare example from a corrupted one?",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#robust-generative-models";
+      },
+    },
+  
+    {
+      id: "research-physical-systems",
+      title: "Generative AI for physical systems",
+      description: "How can molecular energy guide the generation of 3D structures?",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#physical-systems";
+      },
+    },
+  
+    {
+      id: "research-learning-theory",
+      title: "Learning theory and optimization",
+      description: "When should a learning algorithm trust a large error?",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#learning-theory";
+      },
+    },
+  
+    {
+      id: "research-control",
+      title: "Control and reinforcement learning",
+      description: "How can a controller adapt to disturbances it has never seen?",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#control";
+      },
+    },
+  {id: "news-our-paper-when-fractional-calculus-meets-robust-learning-adaptive-robust-loss-functions-was-published-in-knowledge-based-systems",
+          title: 'Our paper When fractional calculus meets robust learning: Adaptive robust loss functions was...',
           description: "",
-          section: "News",},{id: "news-completed-my-ph-d-in-control-and-automation-engineering-at-istanbul-technical-university",
+          section: "News",
+          handler: () => {window.location.href = "/news/#kbs_paper";},
+        },{id: "news-we-posted-a-revised-preprint-of-hessian-informed-flow-matching-on-molecular-generation",
+          title: 'We posted a revised preprint of Hessian-Informed Flow Matching on molecular generation.',
+          description: "",
+          section: "News",
+          handler: () => {window.location.href = "/news/#hessian_flow_matching";},
+        },{id: "news-completed-my-ph-d-in-control-and-automation-engineering-at-istanbul-technical-university",
           title: 'Completed my Ph.D. in Control and Automation Engineering at Istanbul Technical University.',
           description: "",
-          section: "News",},{id: "news-our-paper-robust-flow-matching-under-target-corruption-and-label-noise-was-accepted-to-neurips-2026",
+          section: "News",
+          handler: () => {window.location.href = "/news/#phd_completed";},
+        },{id: "news-our-paper-robust-flow-matching-under-target-corruption-and-label-noise-was-accepted-to-neurips-2026",
           title: 'Our paper Robust Flow Matching under Target Corruption and Label Noise was accepted...',
           description: "",
-          section: "News",},{
+          section: "News",
+          handler: () => {window.location.href = "/news/#robust_flow_matching";},
+        },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
