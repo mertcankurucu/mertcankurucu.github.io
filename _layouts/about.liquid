@@ -35,13 +35,10 @@ layout: default
         <ul class="research-directions">
           {% for topic in site.data.research %}
             <li>
-              <i class="ti ti-{{ topic.icon }}" aria-hidden="true"></i>
-              <div>
-                <h3>
-                  <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">{{ topic.title }}</a>
-                </h3>
-                <p>{{ topic.question }}</p>
-              </div>
+              <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">
+                <i class="ti ti-{{ topic.icon }}" aria-hidden="true"></i>
+                {{ topic.title }}
+              </a>
             </li>
           {% endfor %}
         </ul>

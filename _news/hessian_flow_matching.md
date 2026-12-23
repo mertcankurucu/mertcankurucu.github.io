@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Revised preprint of Hessian-Informed Flow Matching
+title: Hessian-Informed Flow Matching accepted at ICLR 2027
 academic: true
 inline: true
-date: 2026-11-11
+date: 2026-12-16
 ---
 
-We posted a revised preprint of [Hessian-Informed Flow Matching]({{ '/publications/#sprague2027hessian' | relative_url }}) on molecular generation.
+Our paper [Hessian-Informed Flow Matching]({{ '/publications/#sprague2027hessian' | relative_url }}) was accepted to ICLR 2027.
