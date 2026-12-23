@@ -5,7 +5,7 @@ title: Research
 academic: true
 nav: true
 nav_order: 1
-description: My current focus is robust generative modeling, particularly flow matching for physical systems. My work builds on a background in optimization and feedback control.
+description: I study robust generative models and their use in physical systems, drawing on learning theory, optimization, and control.
 ---
 
 <nav class="research-index" aria-label="Research directions">

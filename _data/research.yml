@@ -12,9 +12,9 @@
   title: Generative AI for physical systems
   icon: atom
   overview: >-
-    My work on molecular generation and docking brings physical structure into generative modeling. In Hessian-Informed
-    Flow Matching, we used the curvature of a molecule’s energy landscape to guide the generation of 3D structures.
-    My broader goal is to use physical knowledge to train generative models with less data.
+    I work on generating 3D molecular structures and predicting how molecules bind to proteins. In Hessian-Informed
+    Flow Matching, we used the curvature of a molecule’s energy landscape to shape the paths from noise to data.
+    I’m interested in extending this approach to other physical systems where training data are scarce.
   reading:
     - key: sprague2027hessian
       label: Hessian-informed flow matching
@@ -37,8 +37,8 @@
   icon: wave-sine
   overview: >-
     I’ve worked on adaptive control for quadcopters and used deep reinforcement learning to adjust friction dampers
-    in buildings during earthquakes. One direction for future work is to apply fractional derivatives to the prediction
-    errors that guide reinforcement learning, with the goal of making training more robust to adversarial disturbances.
+    in buildings during earthquakes. A next step is to study whether applying fractional derivatives to
+    temporal-difference errors can make reinforcement learning more robust to adversarial disturbances.
   reading:
     - key: kurucu2026intelligent
       label: Reinforcement learning for seismic control
