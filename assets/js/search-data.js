@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "I study how models learn from noisy data and how the physics of a system can guide generation and control.",
+          description: "I study robust generative models and their use in physical systems, drawing on learning theory, optimization, and control.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -41,7 +41,7 @@ ninja.data = [{
     {
       id: "research-robust-generative-models",
       title: "Robust generative models",
-      description: "How can a model tell a rare example from a corrupted one?",
+      description: "Robust flow matching",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#robust-generative-models";
@@ -51,7 +51,7 @@ ninja.data = [{
     {
       id: "research-physical-systems",
       title: "Generative AI for physical systems",
-      description: "How can molecular energy guide the generation of 3D structures?",
+      description: "Hessian-informed flow matching · Flexible molecular docking",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#physical-systems";
@@ -61,7 +61,7 @@ ninja.data = [{
     {
       id: "research-learning-theory",
       title: "Learning theory and optimization",
-      description: "When should a learning algorithm trust a large error?",
+      description: "Adaptive robust loss functions · Classification with noisy labels",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#learning-theory";
@@ -71,7 +71,7 @@ ninja.data = [{
     {
       id: "research-control",
       title: "Control and reinforcement learning",
-      description: "How can a controller adapt to disturbances it has never seen?",
+      description: "Reinforcement learning for seismic control · Quadcopter position control",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#control";
@@ -82,8 +82,8 @@ ninja.data = [{
           description: "",
           section: "News",
           handler: () => {window.location.href = "/news/#kbs_paper";},
-        },{id: "news-we-posted-a-revised-preprint-of-hessian-informed-flow-matching-on-molecular-generation",
-          title: 'We posted a revised preprint of Hessian-Informed Flow Matching on molecular generation.',
+        },{id: "news-our-paper-hessian-informed-flow-matching-was-accepted-to-iclr-2027",
+          title: 'Our paper Hessian-Informed Flow Matching was accepted to ICLR 2027.',
           description: "",
           section: "News",
           handler: () => {window.location.href = "/news/#hessian_flow_matching";},
