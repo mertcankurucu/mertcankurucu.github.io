@@ -1,9 +1,10 @@
 # Order is intentional. Citations and resource URLs live only in papers.bib.
+- key: sprague2027hessian
+  equal_contributors: 2
+  summary: We use the curvature of a molecule’s energy landscape to guide flow matching toward physically plausible structures.
 - key: kurucu2026robustflow
-  summary: Robust flow matching for generative learning with corrupted targets and noisy labels.
+  summary: We show how corrupted samples and incorrect labels affect flow matching differently and develop a weighting rule for each.
 - key: kurucu2025fractional
-  summary: Adaptive robust loss functions that adjust robustness during learning.
-- key: kurucu2025classification
-  summary: An adaptive robust loss for classification with noisy labels, with robustness adjusted during training.
+  summary: We use fractional derivatives to let a loss function adapt how strongly outliers influence training.
 - key: kurucu2026intelligent
-  summary: Deep reinforcement learning for semi-active friction-damper control in seismically excited buildings.
+  summary: We train a reinforcement learning agent to adjust friction dampers as a building responds to an earthquake.
