@@ -3,8 +3,8 @@ layout: about
 title: Home
 permalink: /
 academic: true
-description: Mert Can Kurucu studies learning under uncertainty, generative modeling, dynamical systems, and control.
-lead: I study how learning algorithms can remain reliable under uncertainty, with a particular focus on generative modeling, dynamical systems, and control.
+description: Mert Can Kurucu studies generative modeling and robust learning, with applications in control engineering and molecular modeling.
+lead: My research focuses on generative modeling and robust learning, with applications in control engineering and molecular modeling.
 subtitle: Visiting Postdoctoral Researcher
 institution: KTH Royal Institute of Technology
 profile:

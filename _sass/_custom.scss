@@ -300,7 +300,7 @@ input:focus-visible {
     scroll-margin-top: 88px;
   }
 
-  // The same short labels and codes connect both research menus to the full titles.
+  // Shared numbering connects both menus to the research sections.
   .index-applications,
   .research-applications {
     --topic-color: var(--application-color);
@@ -323,8 +323,15 @@ input:focus-visible {
   }
   .research-index {
     display: grid;
-    grid-template-columns: 3fr 2fr;
-    gap: 28px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 26px;
+    .index-tracks {
+      padding-right: 20px;
+    }
+    .index-applications {
+      padding-left: 20px;
+      border-left: 1px solid var(--global-divider-color);
+    }
     .index-title {
       font-size: 18px;
       margin: 0 0 12px;
@@ -338,13 +345,13 @@ input:focus-visible {
     a {
       display: flex;
       align-items: flex-start;
-      gap: 12px;
-      padding-block: 7px;
+      gap: 10px;
+      padding-block: 8px;
       font-weight: 500;
       font-size: 1rem;
-      line-height: 1.6;
+      line-height: 1.45;
       color: var(--global-text-color);
-      text-wrap: pretty;
+      text-wrap: balance;
       &:hover,
       &:focus-visible {
         color: var(--topic-color, var(--global-theme-color));
@@ -354,10 +361,6 @@ input:focus-visible {
         }
       }
     }
-  }
-  .index-applications {
-    padding-left: 28px;
-    border-left: 1px solid var(--global-divider-color);
   }
   .research-layout {
     display: grid;
@@ -369,10 +372,6 @@ input:focus-visible {
       grid-template-columns: 1fr;
       padding-left: 26px;
       border-left: 1px solid var(--global-divider-color);
-    }
-    .index-applications {
-      padding: 0;
-      border: 0;
     }
   }
   .research-content {
@@ -433,19 +432,17 @@ input:focus-visible {
   .topic-reading {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px 22px;
+    gap: 6px 12px;
     list-style: none;
     margin: 0;
     padding: 0;
     font-size: 1rem;
+    li {
+      display: flex;
+      gap: 12px;
+    }
     a {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 7px;
-      text-decoration: none;
-      span {
-        text-decoration: underline;
-      }
+      text-decoration: underline;
     }
   }
   .section-heading {
@@ -741,8 +738,19 @@ input:focus-visible {
     }
   }
 }
+@media (min-width: 992px) {
+  .academic-site .research-layout .research-index nav {
+    padding: 0;
+    border: 0;
+  }
+}
+@media (min-width: 992px) and (min-height: 780px) {
+  .academic-site .research-layout .research-index {
+    position: sticky;
+    top: 90px;
+  }
+}
 @media (min-width: 992px) and (min-height: 700px) {
-  .academic-site .research-layout .research-index,
   .academic-site .profile-panel {
     position: sticky;
     top: 90px;
@@ -753,15 +761,11 @@ input:focus-visible {
     .research-layout {
       display: block;
       .research-index {
-        grid-template-columns: 3fr 2fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         margin-bottom: 34px;
         padding: 0 0 28px;
         border: 0;
         border-bottom: 1px solid var(--global-divider-color);
-      }
-      .index-applications {
-        padding-left: 28px;
-        border-left: 1px solid var(--global-divider-color);
       }
     }
     .home-layout {
@@ -848,6 +852,7 @@ input:focus-visible {
     .research-layout .research-index {
       grid-template-columns: 1fr;
       gap: 24px;
+      .index-tracks,
       .index-applications {
         padding: 0;
         border: 0;
@@ -871,6 +876,12 @@ input:focus-visible {
     }
     .research-interest {
       padding-left: 14px;
+    }
+    .topic-reading {
+      flex-direction: column;
+      span {
+        display: none;
+      }
     }
     .research-content .topic-code {
       font-size: 0.875rem;
