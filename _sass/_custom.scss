@@ -318,10 +318,10 @@ input:focus-visible {
     min-width: 0;
   }
   .research-lead {
-    font-size: 1.625rem;
-    font-weight: 600;
-    line-height: 1.4;
-    letter-spacing: -0.025em;
+    font-size: 1.1875rem;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: -0.012em;
     text-wrap: balance;
   }
   .biography {
@@ -941,9 +941,6 @@ input:focus-visible {
       gap: 4px 14px;
       padding-top: 10px;
       max-width: 254px;
-    }
-    .research-lead {
-      font-size: 1.4rem;
     }
     .research-index a {
       font-size: 1rem;
