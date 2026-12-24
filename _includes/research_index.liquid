@@ -1,0 +1,20 @@
+{% assign groups = 'tracks,applications' | split: ',' %}
+<div class="research-index" id="research-index">
+  {% for group in groups %}
+    <nav class="index-{{ group }}" aria-labelledby="{{ group }}-heading">
+      <h{{ include.level | default: 2 }} id="{{ group }}-heading" class="index-title">
+        {% if group == 'tracks' %}Research tracks{% else %}Applications{% endif %}
+      </h{{ include.level | default: 2 }}>
+      <ul>
+        {% for topic in site.data.research[group] %}
+          <li>
+            <a href="{{ include.path }}#{{ topic.id }}" title="{{ topic.title }}">
+              <span class="topic-code">{{ topic.code }}</span>
+              <span>{{ topic.short_title | default: topic.title }}</span>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
+  {% endfor %}
+</div>

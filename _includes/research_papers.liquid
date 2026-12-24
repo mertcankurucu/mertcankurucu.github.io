@@ -1,7 +1,10 @@
 <ul class="topic-reading" aria-label="Related papers">
   {% for key in include.keys %}
     <li>
-      <a href="{{ '/publications/' | relative_url }}#{{ key }}">{{ site.data.research.papers[key] }}</a>
+      <a href="{{ '/publications/' | relative_url }}#{{ key }}">
+        <i class="ti ti-file-text" aria-hidden="true"></i>
+        <span>{{ site.data.research.papers[key] }}</span>
+      </a>
     </li>
   {% endfor %}
 </ul>

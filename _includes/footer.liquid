@@ -24,7 +24,12 @@
     {% endif %}
 
     <div class="container">
-      {{ footer_contents }}
+      {% if site.back_to_top and page.academic and page.redirect != true and page.url != '/teaching/' %}
+        <span>{{ footer_contents }}</span>
+        <a href="#main-content">Back to top <span aria-hidden="true">↑</span></a>
+      {% else %}
+        {{ footer_contents }}
+      {% endif %}
     </div>
   </footer>
 {% endif %}
