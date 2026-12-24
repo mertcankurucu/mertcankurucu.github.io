@@ -4,14 +4,12 @@ tracks:
     heading_id: physical-systems # Preserve links to the former physical systems section.
     code: "01"
     overview: >-
-      I study how errors and biases in training data affect the distributions learned by generative models.
-      My work on flow matching also explores how physical information, such as the curvature of a molecular
-      energy landscape, can guide the design of probability paths.
+      I study how to make flow matching robust to corrupted targets and noisy labels. For molecular generation,
+      I use the curvature of the energy landscape to design probability paths.
     interest: >-
-      I want to understand how generative models can account for uncertainty and systematic bias across data sources.
-      This includes learning from imperfectly aligned image–text pairs and reconciling experimental measurements
-      with simulations and predictions in molecular modeling. I am also interested in how symmetries and
-      conservation laws can help models generalize across physical systems.
+      I am interested in learning from misaligned image–text pairs and accounting for systematic bias
+      when combining simulations with experimental data. Another focus is how symmetries and
+      conservation laws can guide flow matching.
     reading:
       - kurucu2026robustflow
       - sprague2027hessian
@@ -19,13 +17,12 @@ tracks:
     title: Robustness and generalization in deep learning
     code: "02"
     overview: >-
-      I study how training data, loss functions, and optimization algorithms shape what deep networks learn.
-      My work on robust loss functions is part of a broader interest in learning from limited, noisy,
-      or unrepresentative data.
+      I study how deep networks learn from limited or noisy data. My work includes adaptive
+      loss functions and robust classification with noisy labels.
     interest: >-
-      I want to understand when memorization helps a model learn rare patterns and when it makes the model
-      more sensitive to noise. I am also interested in how optimization and regularization affect generalization
-      when the data distribution changes between training and deployment.
+      Memorization can help networks learn rare patterns, but it can also lead them to fit noise.
+      I am interested in how optimization and regularization influence this trade-off
+      and how well the resulting models generalize under distribution shift.
     reading:
       - kurucu2025fractional
       - kurucu2025classification
@@ -33,23 +30,21 @@ tracks:
     title: Time series modeling and representation learning
     code: "03"
     overview: >-
-      I am interested in learning representations of multivariate time series for tasks such as forecasting,
-      classification, anomaly detection, and system identification. A central challenge is to distinguish
-      changes in the underlying dynamics from changes in how the system is observed.
+      My interests include forecasting, classification, anomaly detection, and system identification
+      from multivariate time series. A key challenge is distinguishing changes in system dynamics from sensor faults.
     interest: >-
-      I would like to study how well temporal representations transfer across tasks, systems, and operating
-      conditions. I am particularly interested in the robustness of time series foundation models, recurrent
-      neural networks, and state-space models to missing observations, irregular sampling, and sensor drift.
+      I am interested in how temporal representations transfer across tasks and systems,
+      and how missing observations, irregular sampling, and sensor drift affect time series
+      foundation models, recurrent networks, and state-space models.
   - id: control
     title: Reinforcement learning and adaptive control
     code: "04"
     overview: >-
-      I study how to design controllers that adapt to changes in system dynamics and operating conditions.
-      My work includes online controller tuning and reinforcement learning for systems with uncertain dynamics.
+      My work on adaptive control spans online controller tuning for time-delay systems
+      and reinforcement learning for vibration control.
     interest: >-
-      I am interested in the connections between reinforcement learning, optimal control, and generative modeling,
-      particularly for planning and policy learning. I also want to understand how uncertainty in learned models
-      affects closed-loop stability, performance, and constraint satisfaction.
+      I am interested in combining generative models with optimal control for planning and policy learning.
+      A central question is how uncertainty in learned dynamics affects closed-loop stability and constraint satisfaction.
     reading:
       - kurucu2022online
       - kurucu2026intelligent
@@ -59,17 +54,15 @@ applications:
     code: i.
     title: Learning and control of dynamical systems
     overview: >-
-      I am interested in using data to model dynamical systems, estimate states that cannot be measured directly,
-      and design feedback controllers. Applications include trajectory tracking and disturbance rejection
-      under changing operating conditions.
+      My work includes adaptive position control for quadcopters. I am interested in learning dynamics
+      from input–output data for state estimation, trajectory tracking, and disturbance rejection.
   - id: life-sciences
     code: ii.
     short_title: 3D molecular generation and protein–ligand docking
     title: 3D molecular generation and flexible protein–ligand docking
     overview: >-
       I use flow matching to jointly generate molecular graphs and 3D atomic coordinates.
-      In flexible docking, I study how to predict ligand binding poses while accounting for conformational
-      changes in the protein.
+      My work on docking accounts for protein flexibility when predicting ligand binding poses.
     reading:
       - sprague2027hessian
       - zhou2026robustdock
@@ -77,8 +70,7 @@ applications:
     code: iii.
     title: Structural dynamics and vibration control
     overview: >-
-      I am interested in modeling and controlling the response of structures to dynamic loads.
-      My work includes the optimal placement and real-time control of friction dampers to reduce
+      I study the optimal placement and real-time control of friction dampers to reduce
       earthquake-induced vibrations in buildings.
     reading:
       - kurucu2024intelligent
