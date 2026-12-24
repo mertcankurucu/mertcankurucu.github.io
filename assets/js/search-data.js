@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "I study how models learn from imperfect data and how physics can guide generation, forecasting, and control.",
+          description: "My research focuses on generative models, particularly flow matching. I study how the quality of training data affects generalization and how knowledge of a physical system can guide learning.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -41,19 +41,8 @@ ninja.data = [{
   
     
     {
-      id: "research-learning-theory",
-      title: "T1 · Deep learning under uncertainty and imperfect supervision",
-      description: "Classification with noisy labels · Adaptive robust loss functions",
-      section: "Research",
-      handler: () => {
-        window.location.href = "/research/#learning-theory";
-      },
-    },
-  
-    
-    {
       id: "research-robust-generative-models",
-      title: "T2 · Robust and physics-informed generative modeling",
+      title: "01 Robust and physics-informed generative modeling",
       description: "Robust flow matching · Hessian-informed flow matching",
       section: "Research",
       handler: () => {
@@ -63,9 +52,20 @@ ninja.data = [{
   
     
     {
+      id: "research-learning-theory",
+      title: "02 Robustness and generalization in deep learning",
+      description: "Adaptive robust loss functions · Classification with noisy labels",
+      section: "Research",
+      handler: () => {
+        window.location.href = "/research/#learning-theory";
+      },
+    },
+  
+    
+    {
       id: "research-time-series",
-      title: "T3 · Time series and dynamical systems",
-      description: "Quadcopter position control",
+      title: "03 Time series modeling and representation learning",
+      description: "",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#time-series";
@@ -75,8 +75,8 @@ ninja.data = [{
     
     {
       id: "research-control",
-      title: "T4 · Reinforcement learning and adaptive control",
-      description: "Quadcopter position control · Reinforcement learning for seismic control",
+      title: "04 Reinforcement learning and adaptive control",
+      description: "Online controller tuning · Reinforcement learning for seismic control",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#control";
@@ -86,8 +86,8 @@ ninja.data = [{
     
     {
       id: "research-robotics",
-      title: "A1 · Robotics and dynamical systems",
-      description: "Quadcopter position control",
+      title: "i. Learning and control of dynamical systems",
+      description: "",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#robotics";
@@ -97,8 +97,8 @@ ninja.data = [{
     
     {
       id: "research-life-sciences",
-      title: "A2 · Life sciences",
-      description: "Hessian-informed flow matching · Protein–ligand docking",
+      title: "ii. 3D molecular generation and flexible protein–ligand docking",
+      description: "Hessian-informed flow matching · RobustDock",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#life-sciences";
@@ -108,7 +108,7 @@ ninja.data = [{
     
     {
       id: "research-structural-dynamics",
-      title: "A3 · Structural dynamics and vibration control",
+      title: "iii. Structural dynamics and vibration control",
       description: "Optimal damper placement · Reinforcement learning for seismic control",
       section: "Research",
       handler: () => {
