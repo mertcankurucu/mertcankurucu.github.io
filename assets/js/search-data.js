@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "I study how models learn from imperfect data and how knowledge of physical systems can guide generation, forecasting, and control.",
+          description: "I study how models learn from imperfect data and how physics can guide generation, forecasting, and control.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -42,7 +42,7 @@ ninja.data = [{
     
     {
       id: "research-learning-theory",
-      title: "Deep learning under uncertainty and imperfect supervision",
+      title: "T1 · Deep learning under uncertainty and imperfect supervision",
       description: "Classification with noisy labels · Adaptive robust loss functions",
       section: "Research",
       handler: () => {
@@ -53,7 +53,7 @@ ninja.data = [{
     
     {
       id: "research-robust-generative-models",
-      title: "Robust and physics-informed generative modeling",
+      title: "T2 · Robust and physics-informed generative modeling",
       description: "Robust flow matching · Hessian-informed flow matching",
       section: "Research",
       handler: () => {
@@ -64,7 +64,7 @@ ninja.data = [{
     
     {
       id: "research-time-series",
-      title: "Time series and dynamical systems",
+      title: "T3 · Time series and dynamical systems",
       description: "Quadcopter position control",
       section: "Research",
       handler: () => {
@@ -75,7 +75,7 @@ ninja.data = [{
     
     {
       id: "research-control",
-      title: "Reinforcement learning and adaptive control",
+      title: "T4 · Reinforcement learning and adaptive control",
       description: "Quadcopter position control · Reinforcement learning for seismic control",
       section: "Research",
       handler: () => {
@@ -86,7 +86,7 @@ ninja.data = [{
     
     {
       id: "research-robotics",
-      title: "Robotics and dynamical systems",
+      title: "A1 · Robotics and dynamical systems",
       description: "Quadcopter position control",
       section: "Research",
       handler: () => {
@@ -97,7 +97,7 @@ ninja.data = [{
     
     {
       id: "research-life-sciences",
-      title: "Life sciences",
+      title: "A2 · Life sciences",
       description: "Hessian-informed flow matching · Protein–ligand docking",
       section: "Research",
       handler: () => {
@@ -108,7 +108,7 @@ ninja.data = [{
     
     {
       id: "research-structural-dynamics",
-      title: "Structural dynamics and vibration control",
+      title: "A3 · Structural dynamics and vibration control",
       description: "Optimal damper placement · Reinforcement learning for seismic control",
       section: "Research",
       handler: () => {
