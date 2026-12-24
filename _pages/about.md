@@ -19,6 +19,4 @@ selected_papers: true
 
 I am also interested in incorporating physical principles into learning algorithms. My application interests range from control of dynamical systems to problems in the life sciences, such as 3D molecular generation and protein–ligand docking.
 
-I am a Visiting Postdoctoral Researcher at KTH Royal Institute of Technology, working with [Hossein Azizpour](https://scholar.google.com.tr/citations?user=t6CRgJsAAAAJ) in the [Robotics, Perception and Learning (RPL) division](https://www.kth.se/is/rpl).
-
-I am also a Research and Teaching Assistant in the Department of Control and Automation Engineering at [Istanbul Technical University](https://www.itu.edu.tr/en), where I received my Ph.D. in 2025.
+I am a Visiting Postdoctoral Researcher at KTH Royal Institute of Technology, working with [Hossein Azizpour](https://scholar.google.com.tr/citations?user=t6CRgJsAAAAJ) in the [Robotics, Perception and Learning (RPL) division](https://www.kth.se/is/rpl). I am also a Research and Teaching Assistant in the Department of Control and Automation Engineering at [Istanbul Technical University](https://www.itu.edu.tr/en), where I received my Ph.D. in 2025.
