@@ -62,7 +62,9 @@
     </p>
     <p class="publication-venue">
       {% if entry.journal %}{{ entry.journal }}{% elsif entry.booktitle %}{{ entry.booktitle }}{% elsif entry.eprint %}Preprint{% endif %}
-      {% if entry.year %} · {{ entry.year }}{% endif %}
+      {% if entry.year -%}
+        <span class="publication-year"><span class="year-separator"> · </span>{{ entry.year }}</span>
+      {%- endif %}
       {% if entry.note %} · {{ entry.note }}{% endif %}
     </p>
     {% if presentation.summary %}
