@@ -1,87 +1,85 @@
 tracks:
-  - id: learning-theory
-    title: Deep learning under uncertainty and imperfect supervision
-    code: T1
-    short_title: Learning under uncertainty
-    overview: >-
-      A model can make a large error on a mislabeled example or on a rare but valid one.
-      My work on robust learning explores how much influence each example should have during training.
-    interest: >-
-      I’m interested in how optimization affects generalization when labels are scarce or unreliable.
-      I want to understand when a model can learn from rare examples without memorizing label noise.
-    reading:
-      - kurucu2025classification
-      - kurucu2025fractional
   - id: robust-generative-models
     title: Robust and physics-informed generative modeling
     heading_id: physical-systems # Preserve links to the former physical systems section.
-    code: T2
-    short_title: Robust generative models
+    code: "01"
     overview: >-
-      In robust flow matching, we developed separate weighting rules for corrupted samples and incorrect labels.
-      In Hessian-Informed Flow Matching, we used the curvature of a molecule’s energy landscape to guide
-      the generation of 3D structures.
+      I study how errors and biases in training data affect the distributions learned by generative models.
+      My work on flow matching also explores how physical information, such as the curvature of a molecular
+      energy landscape, can guide the design of probability paths.
     interest: >-
-      I want to extend robust flow matching to text and continuous variables.
-      This could help text-to-image models learn from noisy captions and molecular models generate
-      structures with specified properties. I’m also interested in using symmetries and conservation
-      laws to constrain the trajectories a model generates.
+      I want to understand how generative models can account for uncertainty and systematic bias across data sources.
+      This includes learning from imperfectly aligned image–text pairs and reconciling experimental measurements
+      with simulations and predictions in molecular modeling. I am also interested in how symmetries and
+      conservation laws can help models generalize across physical systems.
     reading:
       - kurucu2026robustflow
       - sprague2027hessian
-  - id: time-series
-    title: Time series and dynamical systems
-    code: T3
-    short_title: Time series and dynamics
+  - id: learning-theory
+    title: Robustness and generalization in deep learning
+    code: "02"
     overview: >-
-      I’ve studied how to tune a quadcopter’s position controller using acceleration measurements.
-      One challenge in working with sensor data is distinguishing a real change in the system from a sensor fault.
+      I study how training data, loss functions, and optimization algorithms shape what deep networks learn.
+      My work on robust loss functions is part of a broader interest in learning from limited, noisy,
+      or unrepresentative data.
     interest: >-
-      I’m interested in learning a system’s dynamics from control inputs and noisy measurements.
-      I want to understand how sensor drift, missing readings, and changes in operating conditions
-      affect forecasts from state-space models and time series foundation models.
+      I want to understand when memorization helps a model learn rare patterns and when it makes the model
+      more sensitive to noise. I am also interested in how optimization and regularization affect generalization
+      when the data distribution changes between training and deployment.
     reading:
-      - kurucu2024normalized
+      - kurucu2025fractional
+      - kurucu2025classification
+  - id: time-series
+    title: Time series modeling and representation learning
+    code: "03"
+    overview: >-
+      I am interested in learning representations of multivariate time series for tasks such as forecasting,
+      classification, anomaly detection, and system identification. A central challenge is to distinguish
+      changes in the underlying dynamics from changes in how the system is observed.
+    interest: >-
+      I would like to study how well temporal representations transfer across tasks, systems, and operating
+      conditions. I am particularly interested in the robustness of time series foundation models, recurrent
+      neural networks, and state-space models to missing observations, irregular sampling, and sensor drift.
   - id: control
     title: Reinforcement learning and adaptive control
-    code: T4
-    short_title: Reinforcement learning and control
+    code: "04"
     overview: >-
-      I’ve developed methods for tuning feedback controllers online. I’ve also used deep
-      reinforcement learning to adjust friction dampers as a building responds to an earthquake.
+      I study how to design controllers that adapt to changes in system dynamics and operating conditions.
+      My work includes online controller tuning and reinforcement learning for systems with uncertain dynamics.
     interest: >-
-      I’m interested in how control policies adapt to changing dynamics. For example, I want to
-      understand how a robot can stay stable when it picks up an unfamiliar load or encounters
-      an external disturbance.
+      I am interested in the connections between reinforcement learning, optimal control, and generative modeling,
+      particularly for planning and policy learning. I also want to understand how uncertainty in learned models
+      affects closed-loop stability, performance, and constraint satisfaction.
     reading:
-      - kurucu2024normalized
+      - kurucu2022online
       - kurucu2026intelligent
 
 applications:
   - id: robotics
-    code: A1
-    short_title: Robotics
-    title: Robotics and dynamical systems
+    code: i.
+    title: Learning and control of dynamical systems
     overview: >-
-      I’m interested in using sensor data to model how a robot responds to control inputs and to improve
-      how it tracks a desired trajectory.
-    reading:
-      - kurucu2024normalized
+      I am interested in using data to model dynamical systems, estimate states that cannot be measured directly,
+      and design feedback controllers. Applications include trajectory tracking and disturbance rejection
+      under changing operating conditions.
   - id: life-sciences
-    code: A2
-    title: Life sciences
+    code: ii.
+    short_title: 3D molecular generation and protein–ligand docking
+    title: 3D molecular generation and flexible protein–ligand docking
     overview: >-
-      I work on generating 3D molecular structures and predicting how a molecule binds to a protein.
+      I use flow matching to jointly generate molecular graphs and 3D atomic coordinates.
+      In flexible docking, I study how to predict ligand binding poses while accounting for conformational
+      changes in the protein.
     reading:
       - sprague2027hessian
       - zhou2026robustdock
   - id: structural-dynamics
-    code: A3
-    short_title: Vibration control
+    code: iii.
     title: Structural dynamics and vibration control
     overview: >-
-      I’ve studied where to place friction dampers in buildings and how to adjust them in real time
-      to reduce vibrations.
+      I am interested in modeling and controlling the response of structures to dynamic loads.
+      My work includes the optimal placement and real-time control of friction dampers to reduce
+      earthquake-induced vibrations in buildings.
     reading:
       - kurucu2024intelligent
       - kurucu2026intelligent
@@ -91,7 +89,7 @@ papers:
   kurucu2025fractional: Adaptive robust loss functions
   kurucu2026robustflow: Robust flow matching
   sprague2027hessian: Hessian-informed flow matching
-  kurucu2024normalized: Quadcopter position control
+  kurucu2022online: Online controller tuning
   kurucu2026intelligent: Reinforcement learning for seismic control
-  zhou2026robustdock: Protein–ligand docking
+  zhou2026robustdock: RobustDock
   kurucu2024intelligent: Optimal damper placement

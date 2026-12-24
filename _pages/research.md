@@ -5,7 +5,9 @@ title: Research
 academic: true
 nav: true
 nav_order: 1
-description: I study how models learn from imperfect data and how physics can guide generation, forecasting, and control.
+description: >-
+  My research focuses on generative models, particularly flow matching. I study how the quality of training
+  data affects generalization and how knowledge of a physical system can guide learning.
 ---
 
 <div class="research-layout">

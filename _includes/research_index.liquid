@@ -3,7 +3,7 @@
   {% for group in groups %}
     <nav class="index-{{ group }}" aria-labelledby="{{ group }}-heading">
       <h{{ include.level | default: 2 }} id="{{ group }}-heading" class="index-title">
-        {% if group == 'tracks' %}Research tracks{% else %}Applications{% endif %}
+        {% if group == 'tracks' %}Research areas{% else %}Applications{% endif %}
       </h{{ include.level | default: 2 }}>
       <ul>
         {% for topic in site.data.research[group] %}
