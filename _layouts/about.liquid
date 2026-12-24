@@ -2,28 +2,28 @@
 layout: default
 ---
 <article class="academic-home">
-  <section class="intro-prose" aria-labelledby="profile-name">
-    <header class="intro-heading">
+  <div class="home-layout">
+    <div class="profile-panel">
+      {% if page.profile.image %}
+        <div class="intro-portrait">
+          {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
+          {% include figure.liquid path=portrait loading="eager" width=page.profile.width height=page.profile.height sizes="(max-width: 640px) 132px, 178px" alt="Mert Can Kurucu" %}
+        </div>
+      {% endif %}
       <h1 id="profile-name">
         {{ site.first_name }}
         {{ site.middle_name }}
         {{ site.last_name }}
       </h1>
-      <p class="intro-role">
-        {{ page.subtitle }}
-        <span aria-hidden="true">·</span> {{ page.institution }}
-      </p>
-    </header>
-    {% if page.profile.image %}
-      <div class="intro-portrait">
-        {% assign portrait = page.profile.image | prepend: 'assets/img/' %}
-        {% include figure.liquid path=portrait loading="eager" width=page.profile.width height=page.profile.height sizes="(max-width: 767px) 176px, (max-width: 991px) 232px, 278px" alt="Mert Can Kurucu" %}
-      </div>
-    {% endif %}
-    <p class="research-lead">{{ page.lead }}</p>
-    <div class="biography">{{ content }}</div>
-    {% include contact_links.liquid %}
-  </section>
+      <p class="intro-role">{{ page.subtitle }}</p>
+      <p class="intro-institution">{{ page.institution }}</p>
+      {% include contact_links.liquid %}
+    </div>
+    <section class="intro-prose" aria-label="About">
+      <p class="research-lead">{{ page.lead }}</p>
+      <div class="biography">{{ content }}</div>
+    </section>
+  </div>
 
   <section class="home-section" aria-labelledby="directions-heading">
     <div class="section-heading">
