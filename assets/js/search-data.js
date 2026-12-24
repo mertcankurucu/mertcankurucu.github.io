@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "My research focuses on generative models, particularly flow matching. I study how the quality of training data affects generalization and how knowledge of a physical system can guide learning.",
+          description: "My research focuses on deep learning under uncertainty and imperfect supervision, with a particular emphasis on generative modeling. I am also interested in incorporating physical principles into learning algorithms. My application interests range from control of dynamical systems to problems in the life sciences, such as 3D molecular generation and protein–ligand docking.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
