@@ -61,7 +61,7 @@ ninja.data = [
     {%- endcapture %}
     {
       id: "research-{{ topic.id }}",
-      title: {{ topic.title | jsonify }},
+      title: {{ topic.code | append: ' · ' | append: topic.title | jsonify }},
       description: {{ related_papers | jsonify }},
       section: "Research",
       handler: () => {

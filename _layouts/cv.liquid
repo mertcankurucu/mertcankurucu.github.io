@@ -7,8 +7,9 @@ layout: default
     <p class="cv-label">Curriculum vitae</p>
     <h1 class="post-title">{{ resume.basics.name }}</h1>
     <p class="post-description">{{ resume.basics.label }}</p>
-    <p>
-      <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a> · <a href="{{ '/research/' | relative_url }}">Research</a> ·
+    <p class="cv-links">
+      <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
+      <a href="{{ '/research/' | relative_url }}">Research</a>
       <a href="{{ '/publications/' | relative_url }}">Publications</a>
     </p>
   </header>

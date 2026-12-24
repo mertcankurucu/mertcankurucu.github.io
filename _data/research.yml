@@ -1,36 +1,38 @@
 tracks:
   - id: learning-theory
     title: Deep learning under uncertainty and imperfect supervision
-    icon: chart-dots
+    code: T1
+    short_title: Learning under uncertainty
     overview: >-
       A model can make a large error on a mislabeled example or on a rare but valid one.
       My work on robust learning explores how much influence each example should have during training.
     interest: >-
-      I’m interested in the theory of generalization when labels are scarce or unreliable.
-      I want to understand how the choice of optimization algorithm affects a model’s ability to
-      learn from rare examples without memorizing label noise.
+      I’m interested in how optimization affects generalization when labels are scarce or unreliable.
+      I want to understand when a model can learn from rare examples without memorizing label noise.
     reading:
       - kurucu2025classification
       - kurucu2025fractional
   - id: robust-generative-models
     title: Robust and physics-informed generative modeling
     heading_id: physical-systems # Preserve links to the former physical systems section.
-    icon: atom
+    code: T2
+    short_title: Robust generative models
     overview: >-
       In robust flow matching, we developed separate weighting rules for corrupted samples and incorrect labels.
       In Hessian-Informed Flow Matching, we used the curvature of a molecule’s energy landscape to guide
       the generation of 3D structures.
     interest: >-
-      I want to extend robust flow matching to text prompts and continuous variables.
-      Examples include text-to-image generation with noisy captions and generating molecules with
-      specified properties. I’m also interested in how symmetries and conservation laws can
-      constrain the trajectories a model generates.
+      I want to extend robust flow matching to text and continuous variables.
+      This could help text-to-image models learn from noisy captions and molecular models generate
+      structures with specified properties. I’m also interested in using symmetries and conservation
+      laws to constrain the trajectories a model generates.
     reading:
       - kurucu2026robustflow
       - sprague2027hessian
   - id: time-series
     title: Time series and dynamical systems
-    icon: wave-sine
+    code: T3
+    short_title: Time series and dynamics
     overview: >-
       I’ve studied how to tune a quadcopter’s position controller using acceleration measurements.
       One challenge in working with sensor data is distinguishing a real change in the system from a sensor fault.
@@ -42,20 +44,23 @@ tracks:
       - kurucu2024normalized
   - id: control
     title: Reinforcement learning and adaptive control
-    icon: adjustments-horizontal
+    code: T4
+    short_title: Reinforcement learning and control
     overview: >-
       I’ve developed methods for tuning feedback controllers online. I’ve also used deep
       reinforcement learning to adjust friction dampers as a building responds to an earthquake.
     interest: >-
-      I’m interested in learning control policies that adapt to changes in a system’s dynamics.
-      For example, I want to study how a robot can compensate for an unfamiliar payload or an
-      external disturbance while maintaining stable feedback control.
+      I’m interested in how control policies adapt to changing dynamics. For example, I want to
+      understand how a robot can stay stable when it picks up an unfamiliar load or encounters
+      an external disturbance.
     reading:
       - kurucu2024normalized
       - kurucu2026intelligent
 
 applications:
   - id: robotics
+    code: A1
+    short_title: Robotics
     title: Robotics and dynamical systems
     overview: >-
       I’m interested in using sensor data to model how a robot responds to control inputs and to improve
@@ -63,6 +68,7 @@ applications:
     reading:
       - kurucu2024normalized
   - id: life-sciences
+    code: A2
     title: Life sciences
     overview: >-
       I work on generating 3D molecular structures and predicting how a molecule binds to a protein.
@@ -70,6 +76,8 @@ applications:
       - sprague2027hessian
       - zhou2026robustdock
   - id: structural-dynamics
+    code: A3
+    short_title: Vibration control
     title: Structural dynamics and vibration control
     overview: >-
       I’ve studied where to place friction dampers in buildings and how to adjust them in real time
