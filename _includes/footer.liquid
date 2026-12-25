@@ -9,6 +9,9 @@
   {% if site.last_updated %}
     Last updated: {{ 'now' | date: '%B %d, %Y' }}.
   {% endif %}
+  {% if site.enable_google_analytics and jekyll.environment == 'production' and page.redirect != true %}
+    <button type="button" id="analytics-settings" aria-controls="analytics-consent" aria-expanded="false" hidden>Cookie settings</button>
+  {% endif %}
 {% endcapture %}
 
 {% if site.footer_fixed %}
@@ -24,12 +27,23 @@
     {% endif %}
 
     <div class="container">
+      <span>{{ footer_contents }}</span>
       {% if site.back_to_top and page.academic and page.redirect != true and page.url != '/teaching/' %}
-        <span>{{ footer_contents }}</span>
         <a href="#main-content">Back to top <span aria-hidden="true">↑</span></a>
-      {% else %}
-        {{ footer_contents }}
       {% endif %}
     </div>
   </footer>
+{% endif %}
+
+{% if site.enable_google_analytics and jekyll.environment == 'production' and page.redirect != true %}
+  <section id="analytics-consent" aria-label="Analytics cookies" hidden>
+    <p>
+      May I use Google Analytics cookies to measure visits, link clicks, traffic sources and approximate locations?
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data</a>
+    </p>
+    <div>
+      <button type="button" value="denied">Decline</button>
+      <button type="button" value="granted">Allow</button>
+    </div>
+  </section>
 {% endif %}
