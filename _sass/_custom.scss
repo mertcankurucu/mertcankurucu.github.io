@@ -469,19 +469,6 @@ input:focus-visible {
     margin-top: 40px;
     padding-top: 36px;
   }
-  .research-interest {
-    margin-block: 20px;
-    padding-left: 18px;
-    border-left: 2px solid var(--global-theme-color);
-    h3 {
-      color: var(--global-theme-color);
-      font-size: 1rem;
-      margin-bottom: 6px;
-    }
-    p {
-      margin: 0;
-    }
-  }
   .research-applications {
     h2 {
       margin-bottom: 26px;
@@ -1000,9 +987,6 @@ input:focus-visible {
     .research-applications h3 {
       gap: 10px;
       text-wrap: balance;
-    }
-    .research-interest {
-      padding-left: 14px;
     }
     .topic-reading {
       flex-direction: column;
