@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "My research focuses on deep learning under uncertainty and imperfect supervision. I am particularly interested in how physical principles can guide generative modeling.",
+          description: "My research focuses on generative modeling and learning under imperfect supervision. I study how models generalize from limited or unreliable data and how physical principles can guide learning. I apply these ideas to problems ranging from the control of dynamical systems to molecular modeling in the life sciences.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -64,7 +64,7 @@ ninja.data = [{
     
     {
       id: "research-time-series",
-      title: "03 Time series modeling and representation learning",
+      title: "03 Robust learning from time series",
       description: "",
       section: "Research",
       handler: () => {
@@ -87,7 +87,7 @@ ninja.data = [{
     {
       id: "research-robotics",
       title: "i. Learning and control of dynamical systems",
-      description: "",
+      description: "Online controller tuning",
       section: "Research",
       handler: () => {
         window.location.href = "/research/#robotics";
@@ -97,7 +97,7 @@ ninja.data = [{
     
     {
       id: "research-life-sciences",
-      title: "ii. 3D molecular generation and flexible protein–ligand docking",
+      title: "ii. Molecular modeling and design",
       description: "Hessian-informed flow matching · RobustDock",
       section: "Research",
       handler: () => {
