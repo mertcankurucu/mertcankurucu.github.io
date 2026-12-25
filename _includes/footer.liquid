@@ -33,3 +33,11 @@
     </div>
   </footer>
 {% endif %}
+
+{% if jekyll.environment == 'production' and site.cloudflare_web_analytics_token != blank and page.redirect != true %}
+  <script
+    type="module"
+    src="https://static.cloudflareinsights.com/beacon.min.js"
+    data-cf-beacon='{"token": {{ site.cloudflare_web_analytics_token | jsonify }}, "spa": false}'
+  ></script>
+{% endif %}
