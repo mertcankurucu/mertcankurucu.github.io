@@ -11,22 +11,25 @@
       "name": "KTH Royal Institute of Technology",
       "position": "Visiting Postdoctoral Researcher",
       "url": "https://www.kth.se/is/rpl",
-      "current": true,
-      "summary": "Robotics, Perception and Learning division. Working with Hossein Azizpour."
+      "startDate": "2025",
+      "department": "Robotics, Perception and Learning division",
+      "summary": "Study robust flow matching for biomolecular data with Hossein Azizpour."
     },
     {
-      "name": "Istanbul Technical University",
+      "name": "Istanbul Technical University (ITU)",
       "position": "Research and Teaching Assistant",
       "url": "https://www.itu.edu.tr/en",
       "startDate": "2019",
-      "summary": "Department of Control and Automation Engineering."
+      "department": "Department of Control and Automation Engineering",
+      "summary": "Develop course materials and lead recitations in machine learning and control. Co-supervise undergraduate and master’s theses with Müjde Güzelkaya."
     },
     {
       "name": "BASIRA Lab",
       "position": "Researcher",
+      "url": "https://basira-lab.com/",
       "startDate": "2020",
       "endDate": "2022",
-      "summary": "Remote collaboration."
+      "summary": "Worked remotely with Islem Rekik to identify influential samples in brain connectivity data using graph neural networks."
     }
   ],
   "education": [
@@ -36,30 +39,44 @@
       "area": "Control and Automation Engineering",
       "startDate": "2020",
       "endDate": "2025",
-      "summary": "Thesis: Fractional-order derivative based adaptive optimization and control methods.",
-      "highlights": ["Supervisors: Müjde Güzelkaya and İbrahim Eksin."]
+      "thesis": "Fractional-order derivative based adaptive optimization and control methods",
+      "supervisors": ["Müjde Güzelkaya", "İbrahim Eksin"]
     },
     {
       "institution": "Istanbul Technical University",
       "studyType": "M.Sc.",
       "area": "Control and Automation Engineering",
       "startDate": "2017",
-      "endDate": "2020"
+      "endDate": "2020",
+      "thesis": "Online tuning of variable-order fractional PID controllers for first-order time delay systems",
+      "supervisors": ["Müjde Güzelkaya"]
     },
     {
       "institution": "Istanbul Technical University",
       "studyType": "B.Sc.",
       "area": "Control and Automation Engineering",
       "startDate": "2012",
-      "endDate": "2017"
+      "endDate": "2017",
+      "thesis": "Effects of fractional and integer-order fuzzy logic PID controllers on dynamic system performances",
+      "supervisors": ["Müjde Güzelkaya"]
     }
   ],
   "service": [
     {
       "name": "Advances in Computational Intelligence, Springer",
       "position": "Managing Editor",
+      "url": "https://link.springer.com/journal/43674/editorial-board",
       "startDate": "2024"
-    },
+    }
+  ],
+  "funding": [
+    {
+      "title": "TÜBİTAK 2219 International Postdoctoral Research Fellowship",
+      "summary": "Flow Matching-Based Deep Generative Learning for Life Science Applications",
+      "institution": "KTH Royal Institute of Technology"
+    }
+  ],
+  "awards": [
     {
       "title": "Top Reviewer",
       "awarder": "NeurIPS",
@@ -69,24 +86,11 @@
       "title": "Silver Reviewer Award",
       "awarder": "ICML",
       "date": "2026"
-    }
-  ],
-  "funding": [
-    {
-      "title": "TÜBİTAK 2219 International Postdoctoral Research Fellowship",
-      "summary": "Research at KTH on flow matching-based deep generative learning for life-science applications."
-    }
-  ],
-  "awards": [
-    {
-      "title": "ITU Publication Award",
-      "awarder": "Istanbul Technical University",
-      "period": "2023–2024"
     },
     {
-      "title": "ITU Publication Award",
-      "awarder": "Istanbul Technical University",
-      "period": "2024–2025"
+      "title": "Publication Award",
+      "awarder": "ITU",
+      "period": "2023–24, 2024–25, 2025–26"
     }
   ]
 }
