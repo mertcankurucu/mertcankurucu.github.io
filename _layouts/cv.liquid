@@ -4,49 +4,65 @@ layout: default
 {% assign resume = site.data.resume %}
 <article class="post web-cv">
   <header class="post-header">
-    <p class="cv-label">Curriculum vitae</p>
+    <div class="cv-heading">
+      <p class="cv-label">Curriculum vitae</p>
+      <button type="button" class="cv-print" onclick="window.print()"><i class="ti ti-printer" aria-hidden="true"></i> Print / Save PDF</button>
+    </div>
     <h1 class="post-title">{{ resume.basics.name }}</h1>
     <p class="post-description">{{ resume.basics.label }}</p>
     <p class="cv-links">
       <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
       <a href="{{ '/research/' | relative_url }}">Research</a>
       <a href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
     </p>
   </header>
   {% if resume %}
-    {% assign sections = site.jsonresume %}
-    {% for section in sections %}
+    {% assign schools = resume.education | map: 'institution' | uniq %}
+    {% for section in site.jsonresume %}
       {% if resume[section].size > 0 %}
         <section class="cv-section" aria-labelledby="cv-{{ section }}">
-          <h2 id="cv-{{ section }}">
-            {% case section -%}
-              {%- when 'work' -%}
-                Research experience
-              {%- when 'education' -%}
-                Education
-              {%- when 'service' -%}
-                Academic service & recognition
-              {%- when 'funding' -%}
-                Funding
-              {%- when 'awards' -%}
-                Publication awards
-            {%- endcase %}
-          </h2>
-          <dl class="cv-entries">
+          <header>
+            <h2 id="cv-{{ section }}">
+              {% case section -%}
+                {%- when 'work' -%}
+                  Experience
+                {%- when 'education' -%}
+                  Education
+                {%- when 'awards' -%}
+                  Awards
+                {%- when 'funding' -%}
+                  Fellowship
+                {%- when 'service' -%}
+                  Editorial service
+              {%- endcase %}
+            </h2>
+            {% if section == 'education' and schools.size == 1 %}
+              <p class="cv-school">{{ schools.first }}</p>
+            {% endif %}
+          </header>
+          <ul class="cv-entries" role="list">
             {% for entry in resume[section] %}
-              <div class="cv-entry">
-                <dt class="cv-period">{% include resume/period.liquid entry=entry %}</dt>
-                <dd>
+              <li class="cv-entry">
+                <div class="cv-entry-heading">
                   <h3>
-                    {% if entry.position -%}
-                      {{- entry.position -}}
-                    {%- elsif entry.studyType -%}
-                      {{- entry.studyType }}, {{ entry.area -}}
+                    {% if entry.studyType -%}
+                      {{- entry.studyType }} in {{ entry.area -}}
+                    {%- elsif entry.awarder -%}
+                      {{- entry.awarder }}
+                      {{ entry.title -}}
                     {%- else -%}
-                      {{- entry.title -}}
+                      {{- entry.position | default: entry.title -}}
                     {%- endif %}
                   </h3>
-                  {% assign institution = entry.name | default: entry.institution | default: entry.awarder %}
+                  {% capture period %}{% include resume/period.liquid entry=entry %}{% endcapture %}
+                  {% assign period = period | strip %}
+                  {% if period != blank %}
+                    <span class="cv-period">{{ period }}</span>
+                  {% endif %}
+                </div>
+                {% assign institution = entry.name | default: entry.institution %}
+                {% unless section == 'education' and schools.size == 1 %}
                   {% if institution %}
                     <p class="cv-institution">
                       {% if entry.url -%}
@@ -54,22 +70,24 @@ layout: default
                       {%- else -%}
                         {{- institution -}}
                       {%- endif %}
+                      {% if entry.department %} · {{ entry.department }}{% endif %}
                     </p>
                   {% endif %}
-                  {% if entry.summary %}
-                    <p>{{ entry.summary }}</p>
-                  {% endif %}
-                  {% if entry.highlights.size > 0 %}
-                    <ul>
-                      {% for highlight in entry.highlights %}
-                        <li>{{ highlight }}</li>
-                      {% endfor %}
-                    </ul>
-                  {% endif %}
-                </dd>
-              </div>
+                {% endunless %}
+                {% if entry.summary %}
+                  <p>{{ entry.summary }}</p>
+                {% endif %}
+                {% if entry.thesis %}
+                  <p class="cv-thesis">
+                    <span>Thesis</span> <cite>{{ entry.thesis }}</cite>
+                  </p>
+                {% endif %}
+                {% if entry.supervisors.size > 0 %}
+                  <p class="cv-supervision">Supervised by {{ entry.supervisors | array_to_sentence_string }}</p>
+                {% endif %}
+              </li>
             {% endfor %}
-          </dl>
+          </ul>
         </section>
       {% endif %}
     {% endfor %}
