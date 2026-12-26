@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Mert Can Kurucu · Education, research experience, funding, and academic service.",
+          description: "Mert Can Kurucu · Academic experience, education, awards, fellowship, and editorial service.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
