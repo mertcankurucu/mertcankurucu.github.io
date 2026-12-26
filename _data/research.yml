@@ -26,10 +26,11 @@ tracks:
     title: Robust learning from time series
     code: "03"
     overview: >-
-      I am interested in what time series foundation models learn during training and how well
-      the resulting representations transfer to new systems and tasks. A central challenge in
-      forecasting, classification, and anomaly detection is to adapt to changes in the underlying
-      dynamics while remaining robust to measurement noise and missing observations.
+      I focus on learning from noisy or incomplete time series for forecasting, classification,
+      and anomaly detection. A key challenge is distinguishing changes in a system’s dynamics
+      from measurement noise or sensor drift. I am also interested in how well representations
+      learned by recurrent networks, state-space models, and time series foundation models
+      transfer to new systems and tasks.
   - id: control
     title: Reinforcement learning and adaptive control
     code: "04"
